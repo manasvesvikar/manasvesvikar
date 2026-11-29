@@ -18,7 +18,7 @@ If a process involves broken data feeds, manual reconciliation loops, or unverif
 * **$700K+ in AP Audited:** Cross-checked vendor billing across 60–70 active accounts against QuickBooks Online to isolate payment-status breaks and eliminate duplicate invoices.
 * **$80K+ in Recovered Leaks:** Traced source contracts and payment histories to resolve $50K+ in historical billing mismatches and escalate $30K+ in anomalous expenses to executive leadership.
 * **37,000+ Records Normalized:** Reverse-engineered the Congress.gov API v3 and built automated extraction and entity-resolution pipelines for LegisTrack.
-* **81.8% ML Accuracy:** Co-authored and published peer-reviewed research on supervised machine-learning models for borrower credit default classification.[cite: 3]
+* **81.8% ML Accuracy:** Co-authored and published peer-reviewed research on supervised machine-learning models for borrower credit default classification.
 
 ---
 
